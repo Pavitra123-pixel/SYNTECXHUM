@@ -1,0 +1,22 @@
+=======================================================
+  DATA CLEANING LOG – SyntecxHub Project 3
+  Generated: 2026-06-24 15:30:52
+=======================================================
+
+[15:30:52] Dataset loaded: '/tmp/sample_dirty.csv' | Shape: (6, 5)
+[15:30:52] Column names standardized: {'Name': 'name', 'Age': 'age', '  Salary ': 'salary', 'Join Date': 'join_date', 'Department': 'department'}
+[15:30:52] Fixing data types...
+[15:30:52]   'join_date': parsed as datetime.
+[15:30:52] Missing values detected:
+name          1
+age           1
+salary        2
+join_date     2
+department    1
+[15:30:52]   'name': 1 missing → filled with mode ('Alice')
+[15:30:52]   'age': 1 missing → filled with mode ('25')
+[15:30:52]   'salary': 2 missing → filled with median (55000.00)
+[15:30:52]   'join_date': 2 missing → filled with mode ('2021-01-10 00:00:00')
+[15:30:52]   'department': 1 missing → filled with mode ('HR')
+[15:30:52] Duplicates removed: 1 rows. New shape: (5, 5)
+[15:30:52] Cleaned dataset saved → '/mnt/user-data/outputs/cleaned_dataset.csv'

@@ -1,0 +1,6 @@
+name,age,salary,join_date,department
+Alice,25,50000.0,2021-01-10,HR
+Bob,25,60000.0,2020-05-15,IT
+Alice,30,55000.0,2021-01-10,HR
+Charlie,abc,70000.0,2021-01-10,HR
+David,22,55000.0,2019-03-22,Finance
